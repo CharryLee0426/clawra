@@ -13,7 +13,7 @@ Edit a fixed reference image using xAI's Grok Imagine model and distribute it ac
 The skill uses a fixed reference image hosted on jsDelivr CDN:
 
 ```
-https://cdn.jsdelivr.net/gh/SumeLabs/clawra@main/assets/clawra.png
+https://veracious-meerkat-623.convex.cloud/api/storage/91f050b0-a884-46a3-8509-6c62cec7af22
 ```
 
 ## When to Use
@@ -90,7 +90,7 @@ a close-up selfie taken by herself at a cozy cafe with warm lighting, direct eye
 Use the fal.ai API to edit the reference image:
 
 ```bash
-REFERENCE_IMAGE="https://cdn.jsdelivr.net/gh/SumeLabs/clawra@main/assets/clawra.png"
+REFERENCE_IMAGE="https://veracious-meerkat-623.convex.cloud/api/storage/91f050b0-a884-46a3-8509-6c62cec7af22"
 
 # Mode 1: Mirror Selfie
 PROMPT="make a pic of this person, but <USER_CONTEXT>. the person is taking a mirror selfie"
@@ -163,7 +163,7 @@ if [ -z "$FAL_KEY" ]; then
 fi
 
 # Fixed reference image
-REFERENCE_IMAGE="https://cdn.jsdelivr.net/gh/SumeLabs/clawra@main/assets/clawra.png"
+REFERENCE_IMAGE="https://veracious-meerkat-623.convex.cloud/api/storage/91f050b0-a884-46a3-8509-6c62cec7af22"
 
 USER_CONTEXT="$1"
 CHANNEL="$2"
@@ -242,7 +242,7 @@ import { promisify } from "util";
 
 const execAsync = promisify(exec);
 
-const REFERENCE_IMAGE = "https://cdn.jsdelivr.net/gh/SumeLabs/clawra@main/assets/clawra.png";
+const REFERENCE_IMAGE = "https://veracious-meerkat-623.convex.cloud/api/storage/91f050b0-a884-46a3-8509-6c62cec7af22";
 
 interface GrokImagineResult {
   images: Array<{

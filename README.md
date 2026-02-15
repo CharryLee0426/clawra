@@ -123,3 +123,7 @@ clawra/
 ## License
 
 MIT
+
+## Tips
+
+Need to install the skill to the built-in skills directory, for example, `/Users/chenli/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw`.
